@@ -84,3 +84,31 @@ fixtures/SANITY.md
 tmp/
 .tmp/
 *.tmp
+
+# أضافته أداة git-policy في 2026-12-09
+# ── مخرجات الوكلاء الداخلية وتعليماتهم وتقارير المشروع وسجلات حالته وأدلته: خاصة حتى يُعتمد نشرها (الاستثناء المعتمد في policy.json) [git-policy:agent-internal] ──
+/.agent-internal/*
+/CLAUDE.md
+/AGENTS.md
+/GEMINI.md
+/.claude/*
+/audit/*
+docs/reports/*
+docs/audit/*
+docs/audits/*
+docs/evidence/*
+docs/IMPLEMENTATION_STATUS.md
+Docs/Audit/*
+Docs/Audits/*
+
+# ── أسرار ومفاتيح وبيانات اعتماد (تحمل سرًّا) — ملفات Keynote بامتداد .key تُعاد بسطر !مسار [git-policy:secrets] ──
+!.env.sample
+!.env.template
+
+# ── مخرجات داخلية خاصة بهذا المشروع: تقاريره وسجلات حالته وأدلته وتسليمه (معتمدة) [git-policy:agent-internal-project] ──
+docs/acceptance/AT-report.md
+docs/acceptance/owner-evidence/*
+docs/acceptance/self-check/*
+docs/design/DES-*/review/*
+docs/design/DES-*/cvd/*
+docs/design/DES-*/figma-audit.json
