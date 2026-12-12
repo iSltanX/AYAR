@@ -158,13 +158,13 @@
 | Node.js | للبناء من المصدر وحده: 24.12.0 أو أحدث (`engines` في [package.json](package.json)، و[.nvmrc](.nvmrc) يحدد 24)، مع npm |
 | الشبكة | للبناء من المصدر وحده: `npm ci` ينزّل التبعيات وملف Electron |
 
-### تنزيل الإصدار الجاهز
-
 ### Homebrew
 
 ```bash
 brew install --cask isltanx/tap/ayar
 ```
+
+### تنزيل الإصدار الجاهز
 
 1. نزّل `AYAR-0.1.1-macos-arm64.zip` (نحو 127 م.ب) و`SHA256SUMS.txt` من [صفحة الإصدار](https://github.com/iSltanX/AYAR/releases/tag/v0.1.1)، أو من الطرفية:
 
